@@ -87,6 +87,19 @@ a:hover {
   top: 70px;
 }
 
+/* div 4: full-width section for the Tableau dashboard */
+.wide-section {
+  max-width: 1340px;
+  margin: 0 auto 30px;
+  padding: 0 20px;
+}
+
+.tableau-wrapper {
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+}
+
 /* content cards */
 .card {
   background-color: #ffffff;
