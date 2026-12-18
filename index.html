@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landon Larsen | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; color: #1f2937; }
+    .navbar { background: #0b2545; }
+    .hero { background: linear-gradient(135deg, #0b2545 0%, #13315c 60%, #134074 100%); color: #fff; padding: 6rem 0 5rem; }
+    .hero .lead { color: #dbe4ee; max-width: 640px; }
+    .accent { color: #f2c14e; }
+    .btn-accent { background: #f2c14e; color: #0b2545; font-weight: 600; border: none; }
+    .btn-accent:hover { background: #e0ad35; color: #0b2545; }
+    .feature-icon { width: 3rem; height: 3rem; border-radius: .75rem; background: #eef2f7; color: #134074; display: inline-flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+    .card { border: none; box-shadow: 0 4px 18px rgba(11,37,69,.08); }
+    footer { background: #0b2545; color: #b8c4d6; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Landon <span class="accent">Larsen</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Résumé</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <p class="text-uppercase fw-semibold accent mb-2">BYU Pre-Business · Class of 2027</p>
+      <h1 class="display-4 fw-bold mb-3">Hi, I'm Landon.</h1>
+      <p class="lead mb-4">I'm a business student at Brigham Young University working toward the Global Supply Chain Management program. I speak Italian fluently, I'm easy to work with, and I pick up new tools fast.</p>
+      <a href="resume.html" class="btn btn-accent btn-lg me-2">View my résumé</a>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <h2 class="fw-bold mb-4">What I bring</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-globe-europe-africa"></i></div>
+          <h3 class="h5 fw-bold">Global perspective</h3>
+          <p class="mb-0">I spent two years living and working in Italy, communicating every day in Italian. Supply chains are global, and so is my experience.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-people"></i></div>
+          <h3 class="h5 fw-bold">People skills</h3>
+          <p class="mb-0">I'm personable and comfortable talking with anyone. That helps when coordinating across teams, suppliers, and cultures.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-lightning-charge"></i></div>
+          <h3 class="h5 fw-bold">Fast learner</h3>
+          <p class="mb-0">I'm not a "tech wiz," but I can figure almost anything out. This website is one example: I built and published it in my Intro to IS course.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-center g-4 mt-5">
+      <div class="col-lg-7">
+        <h2 class="fw-bold">Why supply chain?</h2>
+        <p>Every product we use has a story of how it got here: sourcing, manufacturing, shipping, and getting it to the right place at the right time. I like problems that involve people, planning, and logistics all at once, and supply chain management sits right in the middle of that.</p>
+        <p class="mb-0">My goal is to be admitted to BYU's Global Supply Chain Management program and build a career where I can use my language skills and international experience.</p>
+      </div>
+      <div class="col-lg-5">
+        <div class="card p-4">
+          <h3 class="h6 text-uppercase text-muted fw-semibold">Quick facts</h3>
+          <ul class="list-unstyled mb-0">
+            <li class="py-2 border-bottom"><i class="bi bi-mortarboard me-2 text-primary"></i>Brigham Young University, class of 2027</li>
+            <li class="py-2 border-bottom"><i class="bi bi-translate me-2 text-primary"></i>English and Italian (fluent)</li>
+            <li class="py-2 border-bottom"><i class="bi bi-geo-alt me-2 text-primary"></i>Served in the Italy Rome Mission, 2022–2024</li>
+            <li class="py-2"><i class="bi bi-trophy me-2 text-primary"></i>Lifelong San Francisco 49ers fan</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between">
+      <span>© 2026 Landon Larsen</span>
+      <span><a class="link-light" href="resume.html">Résumé</a></span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

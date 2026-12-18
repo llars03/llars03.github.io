@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faithful to the Niners | Landon Larsen</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+  <div class="banner">
+    <h1>Faithful to the Niners</h1>
+    <p>Why I love the San Francisco 49ers, by Landon Larsen</p>
+  </div>
+
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="resume.html">Résumé</a>
+    <a href="app.html">Field Goal Game</a>
+    <a href="#tableau">Jump to the Tableau graph</a>
+  </div>
+
+  <div class="layout">
+    <div class="main-content">
+
+      <div class="card">
+        <h2 id="top">Why the 49ers?</h2>
+        <p>I've been a 49ers fan for as long as I can remember. The team is named after the miners who rushed to California during the 1849 Gold Rush, which is why the colors are red and gold. Whether it's a great season or a rough one, Sundays are for Niners football.</p>
+        <img class="hero-image" src="football.svg" alt="Illustration of a football on a field">
+        <p class="caption">A football on the field (illustration made for this page).</p>
+      </div>
+
+      <div class="card">
+        <h2>My Niners checklist</h2>
+        <ol>
+          <li>Know the history
+            <ul>
+              <li>Founded in 1946 and joined the NFL in 1950</li>
+              <li>Five Super Bowl championships (XVI, XIX, XXIII, XXIV, XXIX)</li>
+              <li>Home games at Levi's Stadium in Santa Clara since 2014</li>
+            </ul>
+          </li>
+          <li>Know the legends
+            <ul>
+              <li>Joe Montana</li>
+              <li>Jerry Rice</li>
+              <li>Steve Young</li>
+              <li>Ronnie Lott</li>
+            </ul>
+          </li>
+          <li>Watch every game, win or lose</li>
+          <li>Go to a game at Levi's Stadium someday</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>Highlights</h2>
+        <p>Some of the team's top plays from the 2025 season:</p>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/W5xXl9hwwPI" title="49ers Top 10 Plays from 2025 Season"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 id="tableau">What actually wins NFL games?</h2>
+        <p>This interactive Tableau visualization compares team stats with win percentage. Use the buttons to switch metrics, or pick a single team to highlight (try the 49ers).</p>
+        <tableau-viz id="tableauViz"
+          src="https://public.tableau.com/views/NFLWinPercentageScatterPlots/NFLScatterPlots"
+          width="100%" height="760" toolbar="bottom" hide-tabs>
+        </tableau-viz>
+        <p class="caption">Visualization: "All of It Matters" by Kevin Flerlage, on Tableau Public.</p>
+        <p><a href="#top">Back to top</a></p>
+      </div>
+
+    </div>
+
+    <div class="sidebar">
+      <h3>On this page</h3>
+      <ul>
+        <li><a href="#top">Why the 49ers?</a></li>
+        <li><a href="#tableau">Tableau graph</a></li>
+      </ul>
+      <h3>Play my game</h3>
+      <p>Think you could make a game-winning kick? Try my field goal game.</p>
+      <a class="app-button" href="app.html">Play Field Goal Challenge</a>
+      <h3>About me</h3>
+      <p>I'm a pre-business student at BYU. See my <a href="index.html">home page</a> or <a href="resume.html">résumé</a>.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 Landon Larsen · <a href="index.html">Back to my professional site</a></p>
+  </div>
+
+</body>
+</html>

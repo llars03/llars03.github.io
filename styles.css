@@ -1,0 +1,152 @@
+/* Landon Larsen - from-scratch stylesheet */
+
+body {
+  margin: 0;
+  background-color: #f7f1e3;          /* custom background color */
+  color: #2b2b2b;                     /* font color */
+  font-family: Georgia, "Times New Roman", serif;  /* font family */
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #aa0000;                     /* 49ers red */
+}
+
+a {
+  color: #8a6d1d;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #aa0000;
+}
+
+/* div 1: top banner */
+.banner {
+  background-color: #aa0000;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.banner h1 {
+  color: #ffffff;
+  margin: 0;
+  font-size: 2.6em;
+}
+
+.banner p {
+  color: #f3d68c;
+  margin: 6px 0 0;
+}
+
+/* div 2: sticky navigation bar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #2b2b2b;
+  padding: 12px 20px;
+  text-align: center;
+  z-index: 10;
+}
+
+.navbar a {
+  color: #f3d68c;
+  margin: 0 12px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+}
+
+/* div 3: two-column layout (main content + sidebar) */
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.main-content {
+  flex: 3;
+  min-width: 300px;
+}
+
+.sidebar {
+  flex: 1;
+  min-width: 220px;
+  background-color: #ffffff;
+  border-left: 6px solid #b3995d;   /* 49ers gold */
+  padding: 16px 20px;
+  border-radius: 8px;
+  align-self: flex-start;
+  position: sticky;
+  top: 70px;
+}
+
+/* content cards */
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.hero-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;   /* 16:9 */
+  height: 0;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+}
+
+.app-button {
+  display: inline-block;
+  background-color: #aa0000;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.app-button:hover {
+  background-color: #b3995d;
+  color: #ffffff;
+}
+
+.caption {
+  font-size: 0.9em;
+  color: #666666;
+  font-style: italic;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2b2b2b;
+  color: #dddddd;
+}
+
+.footer a {
+  color: #f3d68c;
+}
